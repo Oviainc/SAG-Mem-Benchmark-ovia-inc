@@ -181,8 +181,8 @@ Source data: [LoCoMo](https://github.com/snap-research/locomo) and [LongMemEval 
 | `--concurrency` | 20 | 20 | Parallel questions |
 | `--build-concurrency` | 4 | 4 | Parallel history builds |
 | `--model` | `qwen` | `qwen` | Experiment group and output layout |
-| `--embedding-profile` | — | `qwen3` | Lite encoder: `qwen3` or `bge` |
-| `--embedding-overflow` | — | `error` | Encoder-window rule: `error` or BGE `prefix` |
+| `--embedding-profile` |, | `qwen3` | Lite encoder: `qwen3` or `bge` |
+| `--embedding-overflow` |, | `error` | Encoder-window rule: `error` or BGE `prefix` |
 | `--messages-per-chunk` | 3 | 3 | Maximum messages per chunk; 0 means no cap |
 
 Both methods use 10 expansion seeds and up to 20 expansion terms. The chunk target is 512 BGE tokens; it does not split a source message.
